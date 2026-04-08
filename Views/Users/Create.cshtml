@@ -1,0 +1,18 @@
+@model AwsAspNetApp.Models.User
+
+<h2>Crear Usuario</h2>
+
+<form action="/Users/Create" method="post">
+    
+    <div>
+        <label>Nombre</label>
+        <input type="text" name="Name" />
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input type="text" name="Email" />
+    </div>
+
+    <button type="submit">Guardar</button>
+</form>

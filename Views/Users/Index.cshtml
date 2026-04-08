@@ -1,0 +1,12 @@
+@model List<AwsAspNetApp.Models.User>
+
+<h2>Usuarios</h2>
+
+<a href="/Users/Create">Nuevo Usuario</a>
+
+<ul>
+@foreach (var user in Model)
+{
+    <li>@user.Name - @user.Email</li>
+}
+</ul>
